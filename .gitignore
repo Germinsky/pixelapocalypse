@@ -1,0 +1,17 @@
+node_modules/
+.env
+cache/
+artifacts/
+typechain-types/
+coverage/
+coverage.json
+.DS_Store
+*.log
+
+# Hardhat
+deployments/
+
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/out/
